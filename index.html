@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz de Arquétipos de Marca</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Descubra o Arquétipo da Sua Marca</h1>
+
+        <!-- Seção do Quiz -->
+        <div id="quiz-section">
+            <h2 id="question-text"></h2>
+            <div id="options-container" class="options-container">
+                <!-- As opções serão geradas aqui pelo JavaScript -->
+            </div>
+            <div class="navigation-buttons">
+                <button id="prev-btn" class="btn" style="display: none;">Anterior</button>
+                <button id="next-btn" class="btn">Próxima</button>
+            </div>
+        </div>
+
+        <!-- Seção de Resultados -->
+        <div id="results-section" class="hidden">
+            <h2>Seu Resultado de Arquetipos</h2>
+            <table id="archetypeTable">
+                <thead>
+                    <tr>
+                        <th>Arquétipo</th>
+                        <th>Pontuação</th>
+                    </tr>
+                </thead>
+                <tbody id="archetype-scores-body">
+                    <!-- As pontuações serão preenchidas aqui pelo JavaScript -->
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td><strong>Arquetipo predominante:</strong></td>
+                        <td id="predominantArchetype"></td>
+                    </tr>
+                    <tr> <!-- Nova linha para o arquétipo secundário -->
+                        <td><strong>Arquetipo secundário:</strong></td>
+                        <td id="secondaryArchetype"></td>
+                    </tr>
+                </tfoot>
+            </table>
+            <button id="reset-btn" class="btn">Refazer Quiz</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Align to the top */
+    min-height: 100vh;
+    background-color: #f4f7f6;
+    margin: 20px;
+    color: #333;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+.options-container {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.option-item {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #e0e0e0;
+    transition: background-color 0.3s ease;
+}
+
+.option-item:hover {
+    background-color: #f0f0f0;
+}
+
+.option-item input[type="radio"] {
+    margin-right: 10px;
+    transform: scale(1.2); /* Aumenta o tamanho do radio button */
+}
+
+.option-item label {
+    font-size: 1.1em;
+    cursor: pointer;
+    flex-grow: 1;
+}
+
+.btn {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease;
+    margin: 0 10px;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+.btn:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+.navigation-buttons {
+    margin-top: 30px;
+}
+
+/* Estilos da Tabela de Resultados */
+#archetypeTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+#archetypeTable th, #archetypeTable td {
+    border: 1px solid #e0e0e0;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+#archetypeTable th {
+    background-color: #eef4f7;
+    color: #555;
+    font-weight: 600;
+}
+
+#archetypeTable tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+#archetypeTable tfoot td {
+    background-color: #dbeaf5;
+    font-size: 1.1em;
+    padding: 15px;
+    border-top: 2px solid #a7d0ed;
+}
+
+#predominantArchetype {
+    font-weight: bold;
+    color: #007bff;
+    text-align: center;
+}
+
+#secondaryArchetype { /* Novo estilo para o arquétipo secundário */
+    font-weight: bold;
+    color: #6c757d; /* Um tom de cinza para diferenciar, mas ainda visível */
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
